@@ -1,0 +1,12 @@
+# Ignorar clases compiladas y carpetas de salida
+*.class
+/bin/
+/src/**/*.class
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
+
+# Configuración local de VS Code
+.vscode/
