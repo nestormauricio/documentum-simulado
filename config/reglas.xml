@@ -1,0 +1,6 @@
+<reglas>
+    <tipo nombre='Legal'>
+        <aprobadores>GerenteLegal</aprobadores>
+        <versionamiento>true</versionamiento>
+    </tipo>
+</reglas>
