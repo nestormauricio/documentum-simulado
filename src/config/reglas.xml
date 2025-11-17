@@ -1,0 +1,24 @@
+<reglas>
+  <regla tipo="Contrato" estado="Pendiente" accion="Aprobar"/>
+  <regla tipo="Factura" estado="Pendiente" accion="Revisar"/>
+  <regla tipo="Informe" estado="Pendiente" accion="Revisar"/>
+</reglas>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <reglas>
+    <tipo nombre='Legal'>
+        <aprobadores>GerenteLegal</aprobadores>
+        <versionamiento>true</versionamiento>
+    </tipo>
+</reglas> -->
